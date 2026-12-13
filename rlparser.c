@@ -2472,6 +2472,8 @@ static void ExportParsedData(const char *fileName, int format)
             /*fprintf(outFile, "\nCallbacks found: %i\n\n", callbackCount);*/
             for (int i = 0; i < callbackCount; i++)
             {
+
+                fprintf(outFile, "#[convention(\"platform\")]\n");
                 fprintf(outFile, "pub def %s: fun(", callbacks[i].name);
                 /*fprintf(outFile, "Callback %03i: %s() (%i input parameters)\n", i + 1, callbacks[i].name, callbacks[i].paramCount);*/
                 /*fprintf(outFile, "  Name: %s\n", callbacks[i].name);*/
